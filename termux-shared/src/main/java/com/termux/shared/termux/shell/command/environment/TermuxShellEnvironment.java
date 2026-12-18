@@ -92,6 +92,8 @@ public class TermuxShellEnvironment extends AndroidShellEnvironment {
             }
         }
 
+        environment.put("LANG", "tr_TR.UTF-8");
+        environment.put("LC_ALL", "tr_TR.UTF-8");
         return environment;
     }
 
