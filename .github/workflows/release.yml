@@ -20,10 +20,22 @@ jobs:
           java-version: '17'
           distribution: 'temurin'
 
+      - name: Download Bootstrap ZIPs
+        env:
+          TERMUX_PACKAGE_VARIANT: apt-android-7
+        run: |
+          mkdir -p app/src/main/cpp
+          curl -L -o app/src/main/cpp/bootstrap-aarch64.zip https://github.com/termux/termux-packages/releases/latest/download/bootstrap-aarch64.zip
+          curl -L -o app/src/main/cpp/bootstrap-arm.zip https://github.com/termux/termux-packages/releases/latest/download/bootstrap-arm.zip
+          curl -L -o app/src/main/cpp/bootstrap-i686.zip https://github.com/termux/termux-packages/releases/latest/download/bootstrap-i686.zip
+          curl -L -o app/src/main/cpp/bootstrap-x86_64.zip https://github.com/termux/termux-packages/releases/latest/download/bootstrap-x86_64.zip
+
       - name: Decode Keystore
         run: echo "${{ secrets.KEYSTORE_BASE64 }}" | base64 -d > app/release.jks
 
       - name: Build Release APK
+        env:
+          TERMUX_PACKAGE_VARIANT: apt-android-7
         run: ./gradlew assembleRelease --no-daemon
 
       - name: Sign APK
