@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!DOCTYPE resources [
+    <!ENTITY TERMUX_PACKAGE_NAME "com.termux">
+    <!ENTITY TERMUX_APP_NAME "Termux">
+    <!ENTITY TERMUX_API_APP_NAME "Termux:API">
+    <!ENTITY TERMUX_BOOT_APP_NAME "Termux:Boot">
+    <!ENTITY TERMUX_FLOAT_APP_NAME "Termux:Float">
+    <!ENTITY TERMUX_STYLING_APP_NAME "Termux:Styling">
+    <!ENTITY TERMUX_TASKER_APP_NAME "Termux:Tasker">
+    <!ENTITY TERMUX_WIDGET_APP_NAME "Termux:Widget">
+    <!ENTITY TERMUX_PREFIX_DIR_PATH "/data/data/com.termux/files/usr">
+    ]>
+
+<resources>
+
+    <!-- ReportActivity -->
+    <string name="title_report_text">Rapor Metni</string>
+
+    <!-- ShareUtils -->
+    <string name="title_share_with">Şununla Paylaş</string>
+    <string name="title_open_url_with">URL\'yi Şununla Aç</string>
+
+    <!-- Miscellaneous -->
+    <string name="action_yes">Evet</string>
+    <string name="action_no">Hayır</string>
+    <string name="action_copy">Kopyala</string>
+    <string name="action_share">Paylaş</string>
+    <string name="action_cancel">İptal</string>
+    <string name="action_save_to_file">Dosyaya Kaydet</string>
+
+    <!-- Log Level -->
+    <string name="log_level_title">Günlük Seviyesi</string>
+    <string name="log_level_off">Kapalı</string>
+    <string name="log_level_normal">Normal</string>
+    <string name="log_level_debug">Hata Ayıklama</string>
+    <string name="log_level_verbose">Ayrıntılı</string>
+
+</resources>

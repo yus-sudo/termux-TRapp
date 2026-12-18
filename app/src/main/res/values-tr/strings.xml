@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!DOCTYPE resources [
+    <!ENTITY TERMUX_PACKAGE_NAME "com.termux">
+    <!ENTITY TERMUX_APP_NAME "Termux">
+    <!ENTITY TERMUX_API_APP_NAME "Termux:API">
+    <!ENTITY TERMUX_BOOT_APP_NAME "Termux:Boot">
+    <!ENTITY TERMUX_FLOAT_APP_NAME "Termux:Float">
+    <!ENTITY TERMUX_STYLING_APP_NAME "Termux:Styling">
+    <!ENTITY TERMUX_TASKER_APP_NAME "Termux:Tasker">
+    <!ENTITY TERMUX_WIDGET_APP_NAME "Termux:Widget">
+    ]>
+
+<resources>
+
+    <string name="application_name">&TERMUX_APP_NAME;</string>
+    <string name="shared_user_label">&TERMUX_APP_NAME; kullanıcısı</string>
+
+    <!-- Termux RUN_COMMAND izni -->
+    <string name="permission_run_command_label">&TERMUX_APP_NAME; ortamında komutları çalıştır</string>
+    <string name="permission_run_command_description">&TERMUX_APP_NAME; ortamında rastgele komutları çalıştırın ve dosyalara erişin</string>
+
+    <!-- Termux Bootstrap Paketleri Kurulumu -->
+    <string name="bootstrap_installer_body">Bootstrap paketleri yükleniyor…</string>
+    <string name="bootstrap_error_title">Bootstrap yüklenemedi</string>
+    <string name="bootstrap_error_body">&TERMUX_APP_NAME; bootstrap paketlerini yükleyemedi.</string>
+    <string name="bootstrap_error_abort">İptal</string>
+    <string name="bootstrap_error_try_again">Tekrar dene</string>
+    <string name="bootstrap_error_not_primary_user_message">&TERMUX_APP_NAME; yalnızca birincil kullanıcı olarak çalıştırılabilir.</string>
+
+    <!-- Terminal Kenar Çubuğu ve Kısayollar -->
+    <string name="action_new_session">Yeni oturum</string>
+    <string name="action_new_session_failsafe">Güvenli mod (Failsafe)</string>
+    <string name="title_max_terminals_reached">Maksimum terminal sınırına ulaşıldı</string>
+    <string name="msg_max_terminals_reached">Yeni bir tane oluşturmadan önce mevcut olanları kapatın.</string>
+
+    <string name="title_rename_session">Oturum adını ayarla</string>
+    <string name="action_rename_session_confirm">Ayarla</string>
+    <string name="title_create_named_session">Yeni adlandırılmış oturum</string>
+    <string name="action_create_named_session_confirm">Oluştur</string>
+
+    <string name="action_toggle_soft_keyboard">Klavye</string>
+
+    <string name="msg_enabling_terminal_toolbar">Terminal Araç Çubuğu Etkinleştiriliyor</string>
+    <string name="msg_disabling_terminal_toolbar">Terminal Araç Çubuğu Devre Dışı Bırakılıyor</string>
+
+    <!-- Terminal Açılır Penceresi -->
+    <string name="action_select_url">URL Seç</string>
+    <string name="title_select_url_dialog">Kopyalamak için URL\'ye tıklayın veya açmak için uzun basın</string>
+    <string name="title_select_url_none_found">Terminalde URL bulunamadı.</string>
+    <string name="msg_select_url_copied_to_clipboard">URL panoya kopyalandı</string>
+
+    <string name="action_share_transcript">Transkripti paylaş</string>
+    <string name="title_share_transcript">Terminal transkripti</string>
+    <string name="title_share_transcript_with">Transkripti şuraya gönder:</string>
+
+    <string name="action_share_selected_text">Seçili metni paylaş</string>
+    <string name="title_share_selected_text">Terminal Metni</string>
+    <string name="title_share_selected_text_with">Seçili metni şuraya gönder:</string>
+
+    <string name="action_autofill_username">Kullanıcı adını otomatik doldur</string>
+    <string name="action_autofill_password">Şifreyi otomatik doldur</string>
+
+    <string name="action_reset_terminal">Sıfırla</string>
+    <string name="msg_terminal_reset">Terminal sıfırlandı</string>
+
+    <string name="action_kill_process">Süreci sonlandır (%d)</string>
+    <string name="title_confirm_kill_process">Bu oturumu gerçekten sonlandırmak istiyor musunuz?</string>
+
+    <string name="action_style_terminal">Stil</string>
+    <string name="action_toggle_keep_screen_on">Ekranı açık tut</string>
+    <string name="action_open_help">Yardım</string>
+    <string name="action_open_settings">Ayarlar</string>
+
+    <string name="action_report_issue">Sorun Bildir</string>
+    <string name="msg_generating_report">Rapor Oluşturuluyor</string>
+    <string name="msg_add_termux_debug_info">Raporuna termux hata ayıklama bilgisi eklensin mi?</string>
+
+    <string name="error_styling_not_installed">&TERMUX_STYLING_APP_NAME; eklenti uygulaması yüklü değil.</string>
+    <string name="action_styling_install">Yükle</string>
+
+    <!-- Termux Bildirimleri -->
+    <string name="notification_action_exit">Çıkış</string>
+    <string name="notification_action_wake_lock">Wakelock al</string>
+    <string name="notification_action_wake_unlock">Wakelock serbest bırak</string>
+
+    <!-- Termux Ayarları -->
+    <string name="title_activity_termux_settings">&TERMUX_APP_NAME; Ayarları</string>
+
+    <!-- Termux Uygulama Tercihleri -->
+    <string name="termux_preferences_title">&TERMUX_APP_NAME;</string>
+    <string name="termux_preferences_summary">&TERMUX_APP_NAME; uygulaması için tercihler</string>
+
+    <string name="termux_debugging_preferences_title">Hata Ayıklama</string>
+    <string name="termux_debugging_preferences_summary">Hata ayıklama tercihleri</string>
+
+    <string name="termux_logging_header">Günlüğe Kaydetme</string>
+    <string name="termux_log_level_title">Günlük Seviyesi</string>
+
+    <string name="termux_terminal_view_key_logging_enabled_title">Terminal Görünümü Tuş Günlüğü</string>
+    <string name="termux_terminal_view_key_logging_enabled_off">Günlüklerde terminal görünümü tuşları için giriş olmayacak. (Varsayılan)</string>
+
+    <string name="termux_terminal_io_preferences_title">Terminal I/O</string>
+    <string name="termux_terminal_io_preferences_summary">Terminal I/O tercihleri</string>
+
+    <string name="termux_keyboard_header">Klavye</string>
+    <string name="termux_soft_keyboard_enabled_title">Yazılım Klavyesi Etkin</string>
+    <string name="termux_soft_keyboard_enabled_off">Yazılım klavyesi devre dışı bırakılacak.</string>
+    <string name="termux_soft_keyboard_enabled_on">Yazılım klavyesi etkinleştirilecek. (Varsayılan)</string>
+
+    <string name="termux_terminal_view_preferences_title">Terminal Görünümü</string>
+    <string name="termux_terminal_view_preferences_summary">Terminal görünümü tercihleri</string>
+
+    <string name="about_preference_title">Hakkında</string>
+    <string name="donate_preference_title">Bağış yap</string>
+
+</resources>

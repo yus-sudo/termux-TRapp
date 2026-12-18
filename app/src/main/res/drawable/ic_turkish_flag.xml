@@ -1,0 +1,30 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="1200dp"
+    android:height="800dp"
+    android:viewportWidth="1200"
+    android:viewportHeight="800">
+    <!-- Red background -->
+    <path
+        android:fillColor="#E30A17"
+        android:pathData="M0,0h1200v800H0z" />
+    <!-- White crescent -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M400,400m-200,0a200,200 0,1 1,400 0a200,200 0,1 1,-400 0z M444,400m-160,0a160,160 0,1 1,320 0a160,160 0,1 1,-320 0z"
+        android:fillType="evenOdd" />
+    <!-- White star -->
+    <!-- Center of star: G + L/2 + M = 1/2 + 1/16 + 1/3 = 0.8958 * G? No, let's just place it correctly. -->
+    <!-- Standard Turkish Flag geometry:
+         G = 800 (height)
+         L = 1200 (width)
+         C = 400 (Distance between the outer circle center and the hoist)
+         A = 400 (Outer circle diameter)
+         B = 320 (Inner circle diameter)
+         f = 44 (Distance between the center of the inner and outer circles)
+         D = 200 (Star circle diameter)
+         k = 520 (Distance between the star center and the hoist)
+    -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M573.5,400 l-19.1,-58.8 l50,36.3 l50,-36.3 l-19.1,58.8 l50,36.3 l-61.8,0 l-19.1,58.8 l-19.1,-58.8 l-61.8,0 z" />
+</vector>
